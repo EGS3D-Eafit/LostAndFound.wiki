@@ -1,3 +1,3 @@
-[Activities](Activitie.md)
+[Activities](Activities.md)
 
 
