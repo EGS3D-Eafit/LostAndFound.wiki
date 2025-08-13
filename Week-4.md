@@ -1,0 +1,1 @@
+It was a holiday, so we used the time to advance on the first part of the proyect. We made the Elevator pitch and the requirements priorization
