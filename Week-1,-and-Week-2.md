@@ -1,0 +1,1 @@
+We used the extracurricular time to take the photo for the database we need on the proyect
