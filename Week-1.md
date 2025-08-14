@@ -1,5 +1,1 @@
-Empezamos la primera semana armando y dando ideas para el proyecto, al final una idea fue escogida y se empezó a investigar para ese proyecto
-
-La idea la cual no será dicha a fondo también tenia relación a la guianza, asique se empezó la investigación de como Google maps obtenía las rutas mas cortas
-
-Aquí después de investigar se decide que es mas complejo de lo que se pensaba y se empieza a pensar en un nuevo proyecto
+We started the first week making a brain storm for ideas in the proyect. This idea would be investigated and later changed, so we will not be talking to much about. However we can say it was also about guiding people. Also we need to talk about why it was discarded. It was discarded because it was to complex, if we had the whole year it was feasable, however in only a semester we can not make it.
