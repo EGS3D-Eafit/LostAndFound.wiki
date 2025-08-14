@@ -1,0 +1,1 @@
+We tried to put everything in order, however due to the time limit and problems with the code we had to leave simple the code and prepare to present everything we had up to date.
