@@ -1,1 +1,1 @@
-lkhhkjh
+Here lie the different weekly activities
