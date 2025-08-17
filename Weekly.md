@@ -88,7 +88,7 @@ Worked on the elevator pitch
 
 
 # Week 5
-We tried to put everything in order, however due to the time limit and problems with the code we had to leave simple the code and prepare to present everything we had up to date.
+We tried to put everything in order, however due to the time limit and problems with the code we had to leave simple the code and prepare to present everything we had up to date. Using an idea from David Ballesteros, the development will continue with each of us having our own branch. We will discuss weekly and merge them to the main implementing finished developments.
 
 ## Activities by member
 
