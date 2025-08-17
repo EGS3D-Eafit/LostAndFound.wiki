@@ -1,0 +1,2 @@
+Lost&Found is a service for EAFIT students and visitors who face orientation problems on campus.
+It is called Lost&Found and is a web-based platform that benefits the EAFIT community by increasing accessibility to campus navigation. Unlike external services like Google Maps, our system provides tailored directions, indoor location support, and real-time guidance through AR.
