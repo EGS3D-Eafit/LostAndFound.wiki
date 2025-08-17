@@ -1,1 +1,0 @@
-In the third week we continue working in taking photos and during class, the teacher proposed a work that was to be connected to GitHub. It was individual.
