@@ -21,6 +21,7 @@ Lost&Found is a standalone web-based and mobile-first platform designed to impro
 * Save frequent places.
 
 1.3 User Characteristics
+The target group for lost and found is:
 * Students (new or returning) with smartphone or laptop access.
 * Visitors unfamiliar with campus structure.
 * Staff who need efficient navigation.
