@@ -6,15 +6,15 @@ This is the weekly, here will be the activities made by everyone for each week i
 ---
 
 # Week 1
-We started the first week making a brain storm for ideas in the proyect. This idea would be investigated and later changed, so we will not be talking to much about. However we can say it was also about guiding people. Also we need to talk about why it was discarded. It was discarded because it was too complex, if we had the whole year it was feasable, however in only a semester we can not make it.
+We started the first week making a brain storm for ideas in the proyect. This idea would be investigated and later changed, so we will not be talking to much about. However we can say it was also about guiding people. The idea was making a type of Google-maps centered on movement on the city of Medellin, logging information about bus routes and metro routes with their respective times, so you could press "Where you are" and "Where you want to be", and it would tell you the time it would take, personalized to medellin specifically. This would use graphs with weights being time and money spent, so you could know how much it would cost every route. It would eventually be expanded to travels too, and taxi routes. It would not only give you information, but also the solution, "You want a cab? Here you can put the request. It'll arrive in 10 minutes"...
 
 ## Activities by member
 
 ### David Ballesteros:
 NA
 
-### David Arizmendi:
-NA
+### David Arismendy:
+Main idea that was discarded
 
 ### Simon Tovar:
 NA
@@ -26,45 +26,45 @@ NA
 ---
 
 # Week 2
-In the second week, we noticed problems with our initial idea for the project. The idea was too ambitious for the limited time we had, so we decided to brainstorm different projects. Due to various factors and the professor's advice, we finally decided to stick with the idea of an app for the university, in which people outside the university can locate themselves within the university by opening the app and turning on the camera. If the person needs to go to a specific building, they specify this in the app, and it gives them directions to get there. After getting this part ready, we asked all the members of the group to take photos of the university from different locations to use Gema 3, an extension of Gemini that can process photos and videos, to create a virtual map of the university with the photos and videos.
+In the second week, we noticed problems with our initial idea for the project. The idea was too ambitious for the limited time we had, so we decided to brainstorm different projects. Due to various factors and the professor's advice, we finally decided to stick with the idea of an app for the university, in which people outside the university can locate themselves within the university by opening the app and turning on the camera. If the person needs to go to a specific building, they specify this in the app, and it gives them directions to get there. After finishing touching up the idea, we asked all the members of the group to take photos of the university from different locations to use Gema 3, an extension of Gemini that can process photos and videos, to create a virtual map of the university with the photos and videos.
 
 ## Activities by member
 
 ### David Ballesteros:
-NA
+Created a group to post the pictures and log them
 
-### David Arizmendi:
-NA
+### David Arismendy:
+(Will be off for a while due to emergency)
 
 ### Simon Tovar:
-NA
+Started working on the project skeleton
 
 ### David Quintero:
-NA
-
+Started developing an UI using boostrap
 
 ---
 
 
 #Week 3
-In the third week we continue working in taking photos and during class, the teacher proposed a work that was to be connected to GitHub. It was individual.
+In the third week we continue working in taking photos and during class, we started adding formal requirements and each member kept working on their own.
 
 ## Activities by member
 
 ### David Ballesteros:
-NA
+Class task
 
-### David Arizmendi:
-NA
+### David Arismendy:
+(Will be off for a while due to emergency)
+
 
 ### Simon Tovar:
-NA
+Class task
 
 ### David Quintero:
-NA
+Class task
 
 
-
+---
 
 
 #Week 4
@@ -73,17 +73,16 @@ It was a holiday, so we used the time to advance on the first part of the proyec
 ## Activities by member
 
 ### David Ballesteros:
-NA
+Worked on the elevator pitch
 
-### David Arizmendi:
-NA
+### David Arismendy:
+(Will be off for a while due to emergency)
 
 ### Simon Tovar:
-NA
+Finished the web base for the project
 
 ### David Quintero:
-NA
-
+Worked on the elevator pitch
 
 ---
 
@@ -94,14 +93,13 @@ We tried to put everything in order, however due to the time limit and problems 
 ## Activities by member
 
 ### David Ballesteros:
-NA
+Created a better communications server, worked on the final idea aon how it would look
 
-### David Arizmendi:
-NA
+### David Arismendy:
+Started studying Django and how to implement it appropiately,worked on the final idea on how it would look and finished the weekly
 
 ### Simon Tovar:
-NA
+Worked on the final idea aon how it would look
 
 ### David Quintero:
-NA
-
+Worked on the final idea aon how it would look
