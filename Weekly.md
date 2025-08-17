@@ -93,13 +93,13 @@ We tried to put everything in order, however due to the time limit and problems 
 ## Activities by member
 
 ### David Ballesteros:
-Created a better communications server, worked on the final idea aon how it would look
+Created a better communications server, worked on the final idea and how it would look
 
 ### David Arismendy:
-Started studying Django and how to implement it appropiately,worked on the final idea on how it would look and finished the weekly
+Started studying Django and how to implement it appropiately,worked on the final idea and how it would look and finished the weekly
 
 ### Simon Tovar:
-Worked on the final idea aon how it would look
+Worked on the final idea and how it would look
 
 ### David Quintero:
-Worked on the final idea aon how it would look
+Worked on the final idea and how it would look
