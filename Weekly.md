@@ -45,7 +45,7 @@ Started developing an UI using boostrap
 ---
 
 
-#Week 3
+# Week 3
 In the third week we continue working in taking photos and during class, we started adding formal requirements and each member kept working on their own.
 
 ## Activities by member
@@ -67,7 +67,7 @@ Class task
 ---
 
 
-#Week 4
+# Week 4
 It was a holiday, so we used the time to advance on the first part of the proyect. We made the Elevator pitch and the requirements priorization. We also advanced in creating the code, however we had many issues so we had to leave it simple. Using the work from last week as a great example.
 
 ## Activities by member
@@ -87,7 +87,7 @@ Worked on the elevator pitch
 ---
 
 
-#Week 5
+# Week 5
 We tried to put everything in order, however due to the time limit and problems with the code we had to leave simple the code and prepare to present everything we had up to date.
 
 ## Activities by member
