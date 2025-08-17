@@ -1,1 +1,0 @@
-It was a holiday, so we used the time to advance on the first part of the proyect. We made the Elevator pitch and the requirements priorization. We also advanced in creating the code, however we had many issues so we had to leave it simple. Using the work from last week as a great example.
