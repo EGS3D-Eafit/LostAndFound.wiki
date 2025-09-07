@@ -110,13 +110,17 @@ During this week, the team organized the work by dividing responsibilities among
 
 ## Activities by member
 
-### David Ballesteros: Defined the initial approach to implementing AI features and considered cybersecurity measures.
+### David Ballesteros:
+Defined the initial approach to implementing AI features and considered cybersecurity measures.
 
-### David Arismendy: Focused on how to structure and design the database for the project.
+### David Arismendy: 
+Focused on how to structure and design the database for the project.
 
-### Simon Tovar: Worked on the frontend structure and user interface design.
+### Simon Tovar: 
+Worked on the frontend structure and user interface design.
 
-### David Quintero: Collaborated on the frontend development and overall page design.
+### David Quintero: 
+Collaborated on the frontend development and overall page design.
 
 ---
 # Week 7
@@ -124,13 +128,17 @@ This week, the group concentrated on sharing the progress made in their individu
 
 ## Activities by member
 
-### David Ballesteros: Shared progress on AI and security-related aspects.
+### David Ballesteros: 
+Shared progress on AI and security-related aspects.
 
-### David Arismendy: Presented advancements in database structure and functionality.
+### David Arismendy: 
+Presented advancements in database structure and functionality.
 
-### Simon Tovar: Showed updates on the frontend design and interactions.
+### Simon Tovar: 
+Showed updates on the frontend design and interactions.
 
-### David Quintero: Displayed progress on the frontend layout and design improvements.
+### David Quintero: 
+Displayed progress on the frontend layout and design improvements.
 ---
 # Week 8
 This week, the group concentrated on preparing the second delivery of the project. As part of this process, the team developed the required diagrams, including the component diagram, the deployment diagram, and the database diagram, which together provide a comprehensive view of the system’s architecture and data management. In parallel, the group worked on refining the frontend, ensuring it was aligned with the project’s objectives and user requirements. Additionally, research was conducted to identify and address the necessary technical and functional requirements of the program, laying the groundwork for its continued development and successful implementation.
