@@ -106,6 +106,23 @@ Worked on the final idea and how it would look
 
 ---
 
+# Week 8
+This week, the group concentrated on preparing the second delivery of the project. As part of this process, the team developed the required diagrams, including the component diagram, the deployment diagram, and the database diagram, which together provide a comprehensive view of the system’s architecture and data management. In parallel, the group worked on refining the frontend, ensuring it was aligned with the project’s objectives and user requirements. Additionally, research was conducted to identify and address the necessary technical and functional requirements of the program, laying the groundwork for its continued development and successful implementation.
+
+### David Ballesteros:
+Researched about the virtual enviroment.
+
+### David Arismendy:
+Researched the structure of the backend, and how login could be secure. Also studied about django.
+
+### Simon Tovar:
+Made the deployment diagram with help from David Quintero, and made half of the frontend.
+
+### David Quintero:
+Helped with the Deployment diagram and the frontend.
+
+---
+
 # Week 9
 This week, the group focused on completing the final adjustments to the frontend, ensuring that the interface was both functional and aligned with the project’s design requirements. In addition to this, the team developed the components diagram, which provides a clear representation of the system’s structure, as well as the database diagram, an essential artifact for organizing and managing data effectively. Furthermore, the group created the virtual environment that will serve as the foundation for the upcoming integration with the artificial intelligence module, facilitating a smoother and more controlled development process in the future.
 
