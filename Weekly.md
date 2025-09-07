@@ -105,7 +105,33 @@ Worked on the final idea and how it would look
 Worked on the final idea and how it would look
 
 ---
+# Week 6
+During this week, the team organized the work by dividing responsibilities among the members in order to progress more efficiently. Each member chose a specific area to focus on, ensuring that all critical parts of the project were being addressed. David Ballesteros focused on the implementation of Artificial Intelligence and cybersecurity aspects, while David Arismendy worked on database design and management. On the other hand, Simon Tovar and David Quintero concentrated on the frontend development and the design of the web page. This division of tasks allowed the group to set a clearer path for development and individual progress.
 
+## Activities by member
+
+### David Ballesteros: Defined the initial approach to implementing AI features and considered cybersecurity measures.
+
+### David Arismendy: Focused on how to structure and design the database for the project.
+
+### Simon Tovar: Worked on the frontend structure and user interface design.
+
+### David Quintero: Collaborated on the frontend development and overall page design.
+
+---
+# Week 7
+This week, the group concentrated on sharing the progress made in their individual areas. Each member presented the small features and details they had been working on according to their assigned responsibilities. By doing this, the team was able to evaluate the developments, provide feedback, and ensure that all components were aligned. The collaborative review of these features served as a foundation for integrating the pieces into the project more smoothly.
+
+## Activities by member
+
+### David Ballesteros: Shared progress on AI and security-related aspects.
+
+### David Arismendy: Presented advancements in database structure and functionality.
+
+### Simon Tovar: Showed updates on the frontend design and interactions.
+
+### David Quintero: Displayed progress on the frontend layout and design improvements.
+---
 # Week 8
 This week, the group concentrated on preparing the second delivery of the project. As part of this process, the team developed the required diagrams, including the component diagram, the deployment diagram, and the database diagram, which together provide a comprehensive view of the system’s architecture and data management. In parallel, the group worked on refining the frontend, ensuring it was aligned with the project’s objectives and user requirements. Additionally, research was conducted to identify and address the necessary technical and functional requirements of the program, laying the groundwork for its continued development and successful implementation.
 
