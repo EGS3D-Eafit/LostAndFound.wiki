@@ -72,5 +72,11 @@ The target group for lost and found is:
 <br>
 <img width="678" height="574" alt="image" src="https://github.com/user-attachments/assets/d187a987-e090-4f7f-bebc-eedb59c9ea22" />
 
+## Sprint retrospective
+
+- Continue: We should continue working with the weekly meetings between teamates in the project, keeping up the others on the information about the work that has been done during the week and planning ahead what should and shouldn't be done.
+
+- Stop: Stop the unnecesary branches inside the git. Making the code modularized in order to not rewrite the same file inside the same push of the branch.
+
 
 
