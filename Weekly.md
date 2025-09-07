@@ -139,6 +139,7 @@ Showed updates on the frontend design and interactions.
 
 ### David Quintero: 
 Displayed progress on the frontend layout and design improvements.
+
 ---
 # Week 8
 This week, the group concentrated on preparing the second delivery of the project. As part of this process, the team developed the required diagrams, including the component diagram, the deployment diagram, and the database diagram, which together provide a comprehensive view of the system’s architecture and data management. In parallel, the group worked on refining the frontend, ensuring it was aligned with the project’s objectives and user requirements. Additionally, research was conducted to identify and address the necessary technical and functional requirements of the program, laying the groundwork for its continued development and successful implementation.
