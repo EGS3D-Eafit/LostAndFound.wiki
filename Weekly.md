@@ -103,3 +103,19 @@ Worked on the final idea and how it would look
 
 ### David Quintero:
 Worked on the final idea and how it would look
+
+# Week 9
+This week, the group focused on completing the final adjustments to the frontend, ensuring that the interface was both functional and aligned with the project’s design requirements. In addition to this, the team developed the components diagram, which provides a clear representation of the system’s structure, as well as the database diagram, an essential artifact for organizing and managing data effectively. Furthermore, the group created the virtual environment that will serve as the foundation for the upcoming integration with the artificial intelligence module, facilitating a smoother and more controlled development process in the future.
+
+### David Ballesteros:
+Made the virtual enviroment.
+
+### David Arismendy:
+Created the component diagram, investigated the AI we will use, and made the diagram of the database.
+
+### Simon Tovar:
+Prepared the elevator pitch.
+
+### David Quintero:
+Prepared the final frontend.
+
