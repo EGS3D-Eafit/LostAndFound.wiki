@@ -65,7 +65,7 @@ The target group for lost and found is:
 <br>
  - Components
 <br>
-<img width="600" height="368" alt="image" src="https://github.com/user-attachments/assets/f8050f4c-8c96-48f4-b0c0-2a0be106103f"/>
+<img width="644" height="400" alt="image" src="https://github.com/user-attachments/assets/f8050f4c-8c96-48f4-b0c0-2a0be106103f"/>
 
 
 
