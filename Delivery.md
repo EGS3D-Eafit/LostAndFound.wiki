@@ -53,7 +53,6 @@ The target group for lost and found is:
 <br>
 
  - Mockups
-<br>
 <img width="678" height="368" alt="image" src="https://github.com/user-attachments/assets/55051619-323a-468e-b079-1c133e0bd6fc" />
 <br>
 <br>
@@ -66,13 +65,11 @@ The target group for lost and found is:
 <br>
 
  - Components
-<br>
 <img width="678" height="421" alt="image" src="https://github.com/user-attachments/assets/994b3ac2-db52-46f3-a90a-c7d63e3a079f" />
 <br>
 <br>
 
 - Database
-<br>
 <img width="678" height="574" alt="image" src="https://github.com/user-attachments/assets/d187a987-e090-4f7f-bebc-eedb59c9ea22" />
 
 ## Sprint retrospective
