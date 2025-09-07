@@ -1,6 +1,6 @@
 📦 Deliverables
 
-Deliverable 1:
+# Deliverable 1:
 
 1. Introduction
 
@@ -42,7 +42,7 @@ The target group for lost and found is:
 * R-03: The system shall generate navigation routes within 3 seconds.
 * R-05: The system shall enable camera-based AR overlays within 5 seconds of activation.
 
-Deliverable 2:
+# Deliverable 2:
 
 * Diagrams:
 
