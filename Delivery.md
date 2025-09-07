@@ -44,7 +44,7 @@ The target group for lost and found is:
 
 # Deliverable 2:
 
-## Diagrams:
+* Diagrams:
 
  - Deployment
 <img width="678" height="368" alt="image" src="https://github.com/user-attachments/assets/c50a446d-1f5c-479b-90c3-cedc62edcaaf" />
@@ -65,7 +65,7 @@ The target group for lost and found is:
 <br>
  - Components
 <br>
-<img width="678" height="421" alt="image" src="https://github.com/user-attachments/assets/f8050f4c-8c96-48f4-b0c0-2a0be106103f"/>
+<img width="678" height="574" alt="image" src="https://github.com/user-attachments/assets/d187a987-e090-4f7f-bebc-eedb59c9ea22" />
 
 
 
