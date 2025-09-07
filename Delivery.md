@@ -41,3 +41,31 @@ The target group for lost and found is:
 * R-02: The system shall allow searching for classrooms or points of interest within 2 seconds.
 * R-03: The system shall generate navigation routes within 3 seconds.
 * R-05: The system shall enable camera-based AR overlays within 5 seconds of activation.
+
+Deliverable 2:
+
+* Diagrams:
+
+ - Deployment
+<img width="678" height="368" alt="image" src="https://github.com/user-attachments/assets/c50a446d-1f5c-479b-90c3-cedc62edcaaf" />
+<br>
+<br>
+<br>
+ - Mockups
+<br>
+<img width="678" height="368" alt="image" src="https://github.com/user-attachments/assets/55051619-323a-468e-b079-1c133e0bd6fc" />
+<br>
+<br>
+<img width="678" height="368" alt="image" src="https://github.com/user-attachments/assets/78d253e0-9e61-486b-90b7-7fb08a6d24d9" />
+<br>
+<br>
+<img width="678" height="368" alt="image" src="https://github.com/user-attachments/assets/3541f7a6-abd8-4cdb-aaa4-0a3a0ae5a8dc" />
+<br>
+<br>
+<br>
+ - Components
+<br>
+<img width="678" height="368" alt="image" src="https://github.com/user-attachments/assets/f8050f4c-8c96-48f4-b0c0-2a0be106103f"/>
+
+
+
