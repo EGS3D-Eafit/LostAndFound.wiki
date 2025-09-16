@@ -173,3 +173,20 @@ Prepared the elevator pitch.
 ### David Quintero:
 Prepared the final frontend.
 
+---
+# Week 10
+This week, our team focused on two main areas: frontend improvements and AI planning. Simón Tovar and I worked on refining the frontend design, while Ballesteros and Arismendi discussed ideas and suggestions from the professor for the AI implementation
+
+### David Ballesteros:
+focused on discussing both personal ideas and suggestions from the professor for the implementation of the AI module.
+
+### David Arismendy:
+focused on discussing both personal ideas and suggestions from the professor for the implementation of the AI module.
+
+### Simon Tovar:
+worked on frontend improvements and visual details.
+
+### David Quintero:
+worked on frontend improvements and visual details..
+
+
