@@ -189,4 +189,65 @@ worked on frontend improvements and visual details.
 ### David Quintero:
 worked on frontend improvements and visual details..
 
+---
+# Week 11
+
+This week, our team started to implement the saved locations ands improvements in the overall desing of the frontend
+
+### David Ballesteros:
+supported in the re-organization of some parts of the code
+
+### Simon Tovar:
+worked on the re-desing of the main page
+
+### David Quintero:
+worked on the re-desing of the main page
+
+---
+# Week 12
+
+This week we started the planning on the interactive map and how it will be shown
+
+### David Ballesteros:
+supported in the re-organization of some parts of the code
+
+### Simon Tovar:
+worked on the desing of the map
+
+### David Quintero:
+worked on the coding for the map
+
+---
+# Week 13
+
+This week started the development with AI integration as well the finishing details on the interactive map and re-do of login and singin frontend
+
+### David Ballesteros:
+coded the AI and multiple instructions to automatically save locations data in the data base
+
+### Simon Tovar:
+worked on the re-desing of login and signin
+
+### David Quintero:
+finished the coding and viewing of the main map as well to get coordinates for some of the locations
+
+---
+# Week 14
+
+Finished the work of the last week and started the implementation of the calendar & saved locations
+
+### David Ballesteros:
+finished the AI comparation functionality
+
+### Simon Tovar:
+worked on diagrams for delivery 3
+
+### David Quintero:
+started saved locations and calendar, as well to finish singin and login frontend
+
+
+
+
+
+
 
