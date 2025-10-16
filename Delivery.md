@@ -47,10 +47,8 @@ The target group for lost and found is:
 ## Diagrams:
 
  - Deployment
-<img width="678" height="368" alt="image" src="https://github.com/user-attachments/assets/c50a446d-1f5c-479b-90c3-cedc62edcaaf" />
-<br>
-<br>
-<br>
+
+![WhatsApp Image 2025-10-15 at 5 48 18 PM (2)](https://github.com/user-attachments/assets/bab745ca-78df-4f67-8dd7-58f7dee0b7eb)
 
  - Mockups
 <img width="678" height="368" alt="image" src="https://github.com/user-attachments/assets/55051619-323a-468e-b079-1c133e0bd6fc" />
