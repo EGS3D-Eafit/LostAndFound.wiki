@@ -78,5 +78,23 @@ The target group for lost and found is:
 
 - Stop: Stop the unnecesary branches inside the git. Making the code modularized in order to not rewrite the same file inside the same push of the branch.
 
+# Deliverable 3:
+
+1. Architecture & Data
+
+
+1.1. Deployment Diagram
+
+
+We decided to not use gemini, instead using a package of vit-base-beans which enables us to make it analyze and detect images. And with it the device changed to.
+
+1.2. Component Diagram 
+
+
+We changed it because it was also made with elements that now we will not use, so we eliminated it.
+
+1.3. Data Model
+
+We had overcomplicated ourselves so we went to the really necessary and the rest we cut, because if we wanted something well done it needed to be compact, if one tries to do everything, one end up doing nothing
 
 
