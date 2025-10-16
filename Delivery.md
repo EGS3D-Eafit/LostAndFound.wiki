@@ -89,14 +89,16 @@ The target group for lost and found is:
 We decided to not use gemini, instead using a package of vit-base-beans which enables us to make it analyze and detect images. And with it the device changed to.
 
 1.2. Component Diagram 
-![WhatsApp Image 2025-10-15 at 6 21 56 PM](https://github.com/user-attachments/assets/ed63b003-1ae5-43fa-9a70-17f5b1be73c3)
+
+![WhatsApp Image 2025-10-15 at 7 29 39 PM](https://github.com/user-attachments/assets/7efd1762-2e81-414d-8b39-b05940da0803)
 
 
 
 We changed it because it was also made with elements that now we will not use, so we eliminated it.
 
 1.3. Data Model
-![WhatsApp Image 2025-10-15 at 5 49 39 PM](https://github.com/user-attachments/assets/12cd760f-315f-4766-a227-51fe423192f7)
+![WhatsApp Image 2025-10-15 at 6 19 22 PM](https://github.com/user-attachments/assets/722c9985-8fcd-4108-aab2-372b6b6c3f13)
+
 
 
 We had overcomplicated ourselves so we went to the really necessary and the rest we cut, because if we wanted something well done it needed to be compact, if one tries to do everything, one end up doing nothing
