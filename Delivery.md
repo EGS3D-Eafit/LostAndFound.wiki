@@ -103,4 +103,14 @@ We changed it because it was also made with elements that now we will not use, s
 
 We had overcomplicated ourselves so we went to the really necessary and the rest we cut, because if we wanted something well done it needed to be compact, if one tries to do everything, one end up doing nothing
 
+2. Corporate Image
+
+<img width="270" height="270" alt="image" src="https://github.com/user-attachments/assets/b4bb8990-9e62-45b4-87cd-54ef80651523" />
+<img width="452" height="268" alt="image" src="https://github.com/user-attachments/assets/c241087a-5b26-454e-baf2-9200ac643d62" />
+<img width="434" height="323" alt="image" src="https://github.com/user-attachments/assets/a480cd54-ba8a-4664-a661-365ee516485b" />
+
+
+SLOGAN: Profesionally reuniting you with your forgetfulness
+
+
 
