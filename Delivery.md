@@ -117,4 +117,6 @@ SLOGAN: Profesionally reuniting you with your forgetfulness
 https://youtu.be/uG4NfKn_upw
 
 
+4. Sprint Retrospective:
 
+We need to continue progressing through the sprints in a circular fashion. By this, we mean that all three team members review everyone's progress to ensure it's correct and fully functional. We need to start improving the project wiki so we don't lose our grade for omitting items we submitted elsewhere. We also need to accelerate our sprint progress. We must stop focusing solely on code updates and start considering overall progress, including the backlog and the wiki.
