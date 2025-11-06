@@ -112,5 +112,9 @@ We had overcomplicated ourselves so we went to the really necessary and the rest
 
 SLOGAN: Profesionally reuniting you with your forgetfulness
 
+3. Video retrospective
+
+https://youtu.be/uG4NfKn_upw
+
 
 
