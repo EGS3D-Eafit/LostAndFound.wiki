@@ -126,19 +126,44 @@ We need to continue progressing through the sprints in a circular fashion. By th
 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-568fbc6e-7fff-648f-b7f7-2e5224236725"><h1 dir="ltr" style="line-height:1.2;margin-top:6pt;margin-bottom:3pt;"><span style="font-size:20pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">1. Project requirements</span></h1><br /><div dir="ltr" style="margin-left:0pt;" align="left">
-Requirementidentifier | Requirement Description | Developed (Yes / No) | Sprint
+<!--StartFragment--><html><head></head><body><p>Here’s the section formatted cleanly in <strong>Markdown</strong>, ready to paste directly into your <strong>GitHub Wiki</strong>:</p>
+<hr>
+<h2>1. Project Requirements</h2>
+
+Requirement ID | Requirement Description | Developed | Sprint
 -- | -- | -- | --
 R1 | The system must allow users to register and log in. | Yes | 1
 R2 | The system must allow users to post a lost or found item with details and images. | Yes | 2
 R3 | The system must store and display items in a database (SQLite3). | Yes | 2
 R4 | The system must allow searching and filtering items. | Yes | 3
 R5 | The system must use an AI model to analyze uploaded images (vit-base-beans). | Yes | 3
-R6 | The system must show item locations on a map. |   | The system must show item locations on a map. | Yes | 4
- 
-The system must show item locations on a map.
+R6 | The system must show item locations on a map. | Yes | 4
 R7 | The interface must be responsive and user-friendly. | Yes | 4
 
-</div><br /><br /><br /><h2 dir="ltr" style="line-height:1.2;margin-top:24pt;margin-bottom:6pt;"><span style="font-size:20pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">2. System design</span></h2><br /><h3 dir="ltr" style="line-height:1.2;margin-top:14pt;margin-bottom:4pt;"><span style="font-size:13pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">2.1. Deployment View</span></h3></b><!--EndFragment-->
+
+<hr>
+<h2>2. System Design</h2>
+<h3>2.1 Deployment View</h3>
+<p>The system architecture follows a client–server model. The <strong>client</strong> (web browser or mobile device) communicates with the <strong>server</strong>, which hosts the Django application, AI model, and SQLite3 database. The backend processes requests, performs AI-based image analysis using the vit-base-beans model, and returns structured responses to the frontend.</p>
+<p><strong>Technologies Used:</strong></p>
+<ul>
+<li>
+<p><strong>Backend:</strong> Python 3.11, Django 5.x</p>
+</li>
+<li>
+<p><strong>Frontend:</strong> HTML5, CSS3, Bootstrap 5</p>
+</li>
+<li>
+<p><strong>AI Library:</strong> vit-base-beans</p>
+</li>
+<li>
+<p><strong>Database:</strong> SQLite3</p>
+</li>
+<li>
+<p><strong>Environment:</strong> Localhost / Linux</p>
+</li>
+</ul>
+<hr>
+<p>¿Quieres que te pase ahora también la parte <strong>2.2 Implementation View</strong> y <strong>2.3 Data Model</strong> para continuar el formato del Wiki?</p></body></html><!--EndFragment-->
 </body>
 </html>
