@@ -126,7 +126,7 @@ We need to continue progressing through the sprints in a circular fashion. By th
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here’s the section formatted cleanly in <strong>Markdown</strong>, ready to paste directly into your <strong>GitHub Wiki</strong>:</p>
+
 <hr>
 <h2>1. Project Requirements</h2>
 
@@ -164,6 +164,6 @@ R7 | The interface must be responsive and user-friendly. | Yes | 4
 </li>
 </ul>
 <hr>
-<p>¿Quieres que te pase ahora también la parte <strong>2.2 Implementation View</strong> y <strong>2.3 Data Model</strong> para continuar el formato del Wiki?</p></body></html><!--EndFragment-->
-</body>
-</html>
+
+<html>
+<body>
