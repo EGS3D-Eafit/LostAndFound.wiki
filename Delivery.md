@@ -144,7 +144,7 @@ R7 | The interface must be responsive and user-friendly. | Yes | 4
 <hr>
 <h2>2. System Design</h2>
 <h3>2.1 Deployment View</h3>
-<p>The system architecture follows a client–server model. The <strong>client</strong> (web browser or mobile device) communicates with the <strong>server</strong>, which hosts the Django application, AI model, and SQLite3 database. The backend processes requests, performs AI-based image analysis using the vit-base-beans model, and returns structured responses to the frontend.</p>
+
 <p><strong>Technologies Used:</strong></p>
 <ul>
 <li>
