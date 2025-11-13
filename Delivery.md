@@ -182,6 +182,10 @@ R7 | The interface must be responsive and user-friendly. | Yes | 4
 </body>
 </html>
 
+
+<img width="1910" height="990" alt="image" src="https://github.com/user-attachments/assets/577622c1-a6ab-4f9a-b5c7-85969a6256aa" />
+
+
 4. Video
 
 <html>
