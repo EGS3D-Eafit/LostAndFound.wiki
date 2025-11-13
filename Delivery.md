@@ -173,16 +173,26 @@ R7 | The interface must be responsive and user-friendly. | Yes | 4
 <html>
 <body>
 <!--StartFragment--><h2 data-start="3248" data-end="3274">3. Usability Analysis</h2>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Comment / Observation | Possible Improvement Action | Improvement Implemented
--- | -- | --
-Some users took time to understand the “Add Item” form. | Add tooltip text and examples for each field. | ✅ Yes
-Map display could be improved visually. | Enhanced contrast and simplified icons. | ✅ Yes
-Upload speed for large images was slow. | Added file size limit and compression. | ✅ Yes
 
-</div></div>
-<p data-start="3746" data-end="3996"><strong data-start="3746" data-end="3758">Summary:</strong><br data-start="3758" data-end="3761">
-Users interacted intuitively with the interface. The registration and item posting flows were simple, while the map visualization became clearer after UI adjustments. Overall usability was rated high for clarity and ease of navigation.</p><!--EndFragment-->
+</body>
+</html>
+
+4. Video
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-3a5edc3b-7fff-7b2e-a3f5-10a8ef4a888c"><h1 dir="ltr" style="line-height:1.2;margin-top:6pt;margin-bottom:3pt;"><span style="font-size:20pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">6. Project Management</span></h1><br /><h1 dir="ltr" style="line-height:1.2;margin-top:6pt;margin-bottom:3pt;"><span style="font-size:13pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">6.1. Backlog</span></h1><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+Requirement | Acceptance Criteria | Status | Responsible
+-- | -- | -- | --
+R1 | User can register and log in successfully. | Done | David Ballesteros
+R2 | User can create a new “Lost” or “Found” entry. | Done | Simón Tovar
+R3 | Items persist in the SQLite database. | Done | David Quintero
+R4 | Search returns relevant results. | Done | Simón Tovar
+R5 | Uploaded images are analyzed by vit-base-beans. | Done | David Ballesteros
+R6 | Items appear on the map with correct coordinates. | Done | David Quintero
+R7 | Layout adapts to mobile screens. | Done | Simón Tovar
+
+</div><br /><br /><br /><h1 dir="ltr" style="line-height:1.2;margin-top:6pt;margin-bottom:3pt;"><span style="font-size:13pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">6.2. Weekly Meetings</span></h1><p dir="ltr" style="line-height:1.2;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:10pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Everything is on the weekly part.</span></p><br /><br /><h1 dir="ltr" style="line-height:1.2;margin-top:6pt;margin-bottom:3pt;"><span style="font-size:13pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:700;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">6.3. Retrospective</span></h1><p dir="ltr" style="line-height:1.2;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:10pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The team agreed that it is important to continue maintaining constant communication through GitHub commits and meetings, as well as to keep testing features incrementally to ensure stable progress. Moving forward, the group aims to automate deployment and testing processes to improve efficiency and reduce manual errors. Additionally, it was decided to avoid overcomplicating the project scope with unnecessary features and to stop performing last-minute code refactors close to delivery dates in order to maintain stability and organization throughout development.</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
 
