@@ -183,7 +183,7 @@ R7 | The interface must be responsive and user-friendly. | Yes | 4
 </html>
 
 
-<img width="1910" height="990" alt="image" src="https://github.com/user-attachments/assets/577622c1-a6ab-4f9a-b5c7-85969a6256aa" />
+![WhatsApp Image 2025-11-12 at 11 16 50 PM](https://github.com/user-attachments/assets/2bb82c75-51eb-417f-a9e5-4b5cd6a5ba1c)
 
 
 4. Video
