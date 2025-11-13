@@ -165,5 +165,26 @@ R7 | The interface must be responsive and user-friendly. | Yes | 4
 </ul>
 <hr>
 
+2.2. Implementation View 
+
+2.3. Data Model
+
+
+<html>
+<body>
+<!--StartFragment--><h2 data-start="3248" data-end="3274">3. Usability Analysis</h2>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+Comment / Observation | Possible Improvement Action | Improvement Implemented
+-- | -- | --
+Some users took time to understand the “Add Item” form. | Add tooltip text and examples for each field. | ✅ Yes
+Map display could be improved visually. | Enhanced contrast and simplified icons. | ✅ Yes
+Upload speed for large images was slow. | Added file size limit and compression. | ✅ Yes
+
+</div></div>
+<p data-start="3746" data-end="3996"><strong data-start="3746" data-end="3758">Summary:</strong><br data-start="3758" data-end="3761">
+Users interacted intuitively with the interface. The registration and item posting flows were simple, while the map visualization became clearer after UI adjustments. Overall usability was rated high for clarity and ease of navigation.</p><!--EndFragment-->
+</body>
+</html>
+
 <html>
 <body>
