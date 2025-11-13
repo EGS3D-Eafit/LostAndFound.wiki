@@ -144,6 +144,7 @@ R7 | The interface must be responsive and user-friendly. | Yes | 4
 <hr>
 <h2>2. System Design</h2>
 <h3>2.1 Deployment View</h3>
+<img width="1062" height="551" alt="image" src="https://github.com/user-attachments/assets/ce5e19b5-4bb7-4234-ac8a-5c3c9012bf71" />
 
 <p><strong>Technologies Used:</strong></p>
 <ul>
@@ -167,8 +168,12 @@ R7 | The interface must be responsive and user-friendly. | Yes | 4
 
 2.2. Implementation View 
 
+<img width="1333" height="770" alt="image" src="https://github.com/user-attachments/assets/30676b51-eeca-4a8d-936e-937812bbff13" />
+
+
 2.3. Data Model
 
+<img width="975" height="341" alt="image" src="https://github.com/user-attachments/assets/aff7bc6d-9114-4042-ab31-c4230ffae017" />
 
 <html>
 <body>
